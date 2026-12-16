@@ -1,0 +1,503 @@
+export const menulists = [
+  {
+    id: 1,
+    path: "/",
+    link: "home",
+  },
+  {
+    id: 2,
+    path: "/product",
+    link: "product",
+  },
+  {
+    id: 3,
+    path: "/listing",
+    link: "Listing",
+  },
+  {
+    id: 4,
+    path: "/about",
+    link: "about",
+  },
+  {
+    id: 5,
+    path: "/services",
+    link: "Services",
+  },
+  {
+    id: 6,
+    path: "/contact",
+    link: "Contact",
+  },
+];
+
+export const categorylists = [
+  {
+    id: 1,
+    image: "../images/category/c1.png",
+    title: "electronics",
+  },
+  {
+    id: 2,
+    image: "../images/category/c2.png",
+    title: "Gears",
+  },
+  {
+    id: 3,
+    image: "../images/category/c3.png",
+    title: "collectibles",
+  },
+  {
+    id: 4,
+    image: "../images/category/c4.png",
+    title: "real state",
+  },
+  {
+    id: 5,
+    image: "../images/category/c5.png",
+    title: "vehicles",
+  },
+  {
+    id: 6,
+    image: "../images/category/c6.png",
+    title: "accessories",
+  },
+  {
+    id: 7,
+    image: "../images/category/c7.png",
+    title: "fashion",
+  },
+];
+
+export const productlists = [
+  {
+    id: 1,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/nuron-art-demo-image-7-768x768.png",
+    title: "Blown Glass Creations for Every Occasion",
+    bprice: 853,
+    price: 5000,
+    catgeory: "Arts",
+  },
+  {
+    id: 2,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/nuron-art-demo-image-8-390x532.png",
+    title: "Capturing Nature’s Beauty",
+    bprice: 452,
+    price: 1420,
+    catgeory: "Arts",
+  },
+  {
+    id: 3,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/nuron-art-demo-image-1-390x532.png",
+    title: "Ceramic Tea Sets with a Twist",
+    bprice: 105,
+    price: 100,
+    catgeory: "Arts",
+  },
+  {
+    id: 4,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/automotive_product-01-600x600.jpg",
+    title: "Vintage Motorcycles and Scooters",
+    bprice: 40000,
+    price: 50000,
+    catgeory: "Automotive",
+  },
+  {
+    id: 5,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/automotive_product-02-600x600.jpg",
+    title: "Off-Road Adventure Seekers",
+    bprice: 4000,
+    price: 8000,
+    catgeory: "Automotive",
+  },
+  {
+    id: 6,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/automotive_product-04-600x600.jpg",
+    title: "Rare Exotics and Supercars",
+    bprice: 40000,
+    price: 80000,
+    catgeory: "Automotive",
+  },
+  {
+    id: 6,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/books_demo_product_07-600x600.jpg",
+    title: "Rare Exotics and Supercars",
+    bprice: 400,
+    price: 800,
+    catgeory: "Romantic Escapes",
+  },
+  {
+    id: 7,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/books_demo_product_02-600x600.jpg",
+    title: "Epic Fantasy Chronicles",
+    bprice: 200,
+    price: 800,
+    catgeory: "Romantic Escapes",
+  },
+  {
+    id: 8,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/books_demo_product_09-600x600.jpg",
+    title: "Graphic Non-Fiction",
+    bprice: 200,
+    price: 800,
+    catgeory: "Romantic Escapes",
+  },
+  {
+    id: 9,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/coin-auction-demo-product-10-768x768.jpg",
+    title: "Coin Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+    catgeory: "Arts",
+  },
+  {
+    id: 10,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/coin-auction-demo-product-07-768x768.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 11,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/lab-product-05-768x768.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://netstorm-react.theme-land.com/img/auction_4.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://netstorm-react.theme-land.com/img/auction_5.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://netstorm-react.theme-land.com/img/auction_6.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://netstorm-react.theme-land.com/img/auction_7.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://netstorm-react.theme-land.com/img/auction_8.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://bidout-wp.b-cdn.net/wp-content/uploads/2022/10/Image-10.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/antiques-demo-product-09-768x768.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://bidpro.webdevia.com/wp-content/uploads/2018/12/photo-1596568359553-a56de6970068-600x414.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://bidpro.webdevia.com/wp-content/uploads/2018/05/florian-klauer-mk7D-4UCfmg-unsplash-600x414.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://bidpro.webdevia.com/wp-content/uploads/2018/05/igor-karimov-59MGmlUiqwA-unsplash-600x414.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://bidpro.webdevia.com/real-estate-auction-marketplace/wp-content/uploads/sites/5/2022/03/home-9-1-450x338.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/antiques-demo-product-10-768x768.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://jew-theme.myshopify.com/cdn/shop/files/Rectangle_144.png?v=1703498789&width=1500",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-05.jpg",
+    title: "2018 Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-06.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-07.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-08.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-01.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-02.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-03.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+  {
+    id: 1,
+    image: "https://themesflat.co/html/open9/assets/images/box-item/card-item-04.jpg",
+    title: "Watch Hyundai Sonata",
+    bprice: 853,
+    price: 5000,
+  },
+];
+
+export const processList = [
+  {
+    id: "01",
+    title: "Sign up",
+    desc: "Sign your car up via our contact form or via the WhatsApp chat on the website. Send us a couple of pictures of the car that you want to put up for auction.",
+    cover: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/01/shape-7.png",
+  },
+  {
+    id: "02",
+    title: "Auction goes online",
+    desc: "As soon as we collect enough cars for the auction (we strive for 25 to 40 cars per auction), the auction will show up on the website.",
+    cover: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/auction.png",
+  },
+  {
+    id: "03",
+    title: "Closing auction",
+    desc: "After the viewing day(s) the auction is still a few days open for new bids. We evaluate the highest bid after the closing of an auction.",
+    cover: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/auction-2.png",
+  },
+  {
+    id: "04",
+    title: "The last steps",
+    desc: "After the car is sold to the highest bidder, all the cars will be collected by the buyers on a determined date.",
+    cover: "https://rainbowthemes.net/themes/nuron/wp-content/uploads/2023/09/auction-3.png",
+  },
+];
+
+export const topSellerList = [
+  {
+    id: 1,
+    title: "Straw Hat",
+    profile: "https://wallpapers-clan.com/wp-content/uploads/2022/09/one-piece-pfp-1.jpg",
+    amount: "3000000000",
+  },
+  {
+    id: 2,
+    title: "Black Leg",
+    profile: "https://images.surferseo.art/8786cae1-7001-44ab-b11a-aacee7753f6e.jpeg",
+    amount: "1079000000",
+  },
+  {
+    id: 3,
+    title: "Red Hair",
+    profile: "https://images.surferseo.art/3458fae1-13ef-4b03-96be-14fa9482181e.jpeg",
+    amount: "4590000000",
+  },
+  {
+    id: 4,
+    title: "Roronoa",
+    profile: "https://images.surferseo.art/05235be7-5112-41af-8093-5439b51a71cb.jpeg",
+    amount: "1111000000",
+  },
+  {
+    id: 5,
+    title: "Nami",
+    profile: "https://images.surferseo.art/d5550d68-edf8-4399-9963-5e21935489da.jpeg",
+    amount: "332000000",
+  },
+  {
+    id: 6,
+    title: "Fire Fist",
+    profile: "https://i.pinimg.com/originals/b3/28/03/b3280366fb80e17c3d8969b77bd6946c.jpg",
+    amount: "540000000",
+  },
+  {
+    id: 7,
+    title: "Nico Robin",
+    profile: "https://images.surferseo.art/e509db14-f9fc-44e7-a520-8a0e63430c85.jpeg",
+    amount: "970000000",
+  },
+  {
+    id: 8,
+    title: "Rengoku",
+    profile: "https://images.surferseo.art/f84f3f42-2803-4b2a-93a7-b332ef902cea.jpeg",
+    amount: "100000000",
+  },
+  {
+    id: 9,
+    title: "Akaza",
+    profile: "https://images.surferseo.art/35c259cb-4ceb-4e64-bae1-7b02046bff67.jpeg",
+    amount: "300000000",
+  },
+  {
+    id: 10,
+    title: "Tengen",
+    profile: "https://images.surferseo.art/dab2adc0-d066-4a38-b019-57a8966e178c.jpeg",
+    amount: "1000000000",
+  },
+];
+
+export const trustList = [
+  {
+    id: 1,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor1.png",
+  },
+  {
+    id: 2,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor3.png",
+  },
+  {
+    id: 3,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor2.png",
+  },
+  {
+    id: 4,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor4.png",
+  },
+  {
+    id: 5,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor5.png",
+  },
+  {
+    id: 6,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor6.png",
+  },
+  {
+    id: 7,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor7.png",
+  },
+  {
+    id: 8,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor8.png",
+  },
+  {
+    id: 9,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor9.png",
+  },
+  {
+    id: 10,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor1.png",
+  },
+  {
+    id: 4,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor3.png",
+  },
+  {
+    id: 5,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor8.png",
+  },
+  {
+    id: 6,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor1.png",
+  },
+  {
+    id: 7,
+    profile: "https://bidout-react.vercel.app/images/bg/sponsor9.png",
+  },
+];
+
+export const topList = [
+  {
+    id: 1,
+    catgeory: "Roronoa Zoro",
+    total: 7,
+    img1: "https://static1.cbrimages.com/wordpress/wp-content/uploads/2022/07/Collage-Maker-08-Jul-2022-1016-PM.jpg",
+    img2: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2024/11/zoro-1.jpg",
+    img3: "https://static1.srcdn.com/wordpress/wp-content/uploads/2021/02/Zoro-using-Wado-Ichimonji-in-one-piece-1.jpeg",
+    img4: "https://static1.srcdn.com/wordpress/wp-content/uploads/2024/12/zoro-holding-a-rusty-broken-yubashiri-in-one-piece.jpg",
+    
+  },
+  {
+    id: 2,
+    catgeory: "Black leg Sanji",
+    total: 10,
+    img1: "https://static1.cbrimages.com/wordpress/wp-content/uploads/2020/02/Joue-Shot-Sanji.jpg",
+    img2: "https://gdm-assets.b-cdn.net/images/ncavvykf/epicstream/e5da1b8d867ab8bf63b88e350d69d3dea49959a0-1280x720.jpg?rect=0,25,1280,671&w=660&h=346&auto=format",
+    img3: "https://static1.cbrimages.com/wordpress/wp-content/uploads/2019/10/Sanji-7-Cropped-1.jpg",
+    img4: "https://i.pinimg.com/originals/99/52/04/995204d43e3c40625fd43dffe4344c8a.jpg",
+  },
+  {
+    id: 3,
+    catgeory: "Dracule Mihawk",
+    total: 8,
+    img1: "https://static1.srcdn.com/wordpress/wp-content/uploads/2024/02/mihawk-3.jpg",
+    img2: "https://fwmedia.fandomwire.com/wp-content/uploads/2025/02/07233000/Mihawks-Sword-1.jpg",
+    img4: "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/05/ezgif-com-gif-maker-2-cropped.jpg",
+    img3: "https://static1.cbrimages.com/wordpress/wp-content/uploads/2023/05/img_4098.jpeg",
+  },
+  {
+    id: 4,
+    catgeory: "Monkey · D · Luffy",
+    total: 4,
+    img3: "https://i.pinimg.com/originals/62/8b/d4/628bd4b861bc90495b32c9723442f933.jpg",
+    img2: "https://wallpapers.com/images/hd/close-up-jolly-kid-one-piece-luffy-pfp-z8hbulq8x571r2ef.jpg",
+    img4: "https://www.asiamediajournal.com/wp-content/uploads/2022/11/Free-One-Piece-Monkey-D.-Luffy-PFP.jpg",
+    img1: "https://wallpapers.com/images/featured/luffy-pfp-2zmiybnpu693b69o.jpg",
+  },
+];
