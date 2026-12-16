@@ -1,17 +1,15 @@
-import Cookies from 'js-cookie';
+import Cookies from "js-cookie";
 import axios from "axios";
-// const jwt = require("jsonwebtoken");
-// baseURL: "https://gateway.bisrattv.com/api",
 
 const instance = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: "https://bidspot-br23.onrender.com/api",
 });
 
 instance.defaults.headers.common["Authorization"] =
-    Cookies.get('token')||"ftyftyf";
+  Cookies.get("token") || "ftyftyf";
 
 //   generateToken(user._id)
 
 export default instance;
 
-export const baseURL = "http://localhost:5000/api";
+export const baseURL = "https://bidspot-br23.onrender.com/api";
