@@ -12,8 +12,8 @@ export const Income = () => {
 
   useEffect(() => {
     dispatch(getIncome());
-  }, [dispatch])
-
+  }, [dispatch]);
+  //Some change on the frontend
   return (
     <>
       <section>
