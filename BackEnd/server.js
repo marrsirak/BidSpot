@@ -20,18 +20,18 @@ const app = express();
 app.use(express.json());
 app.use(cookieParser());
 app.use(
-    express.urlencoded({
-        extended: false,
-    })
+  express.urlencoded({
+    extended: false,
+  }),
 );
 app.use(bodyparser.json());
 
 // CORS setup
 app.use(
-    cors({
-        origin: ["http://localhost:3000"],
-        credentials: true,
-    })
+  cors({
+    origin: ["http://localhost:3000", "https://bidspott.netlify.app"],
+    credentials: true,
+  }),
 );
 
 // Routes
@@ -40,7 +40,7 @@ app.use("/api/category", categoryRoute);
 app.use("/api/bidding", biddingRoute);
 app.use("/api/product", productRoute);
 app.use("/api/payments", paymentRoute);
-app.use('/api/contact', contactRoute);
+app.use("/api/contact", contactRoute);
 
 // Error handling middleware
 app.use(errorHandler);
@@ -50,29 +50,29 @@ app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 // Home route
 app.get("/", (req, res) => {
-    res.send("Home Pages");
+  res.send("Home Pages");
 });
 
 // Database connection and server start
 const PORT = process.env.PORT || 5000;
 
 mongoose
-    .connect(process.env.DATABASE_CLOUD)
-    .then(() => {
-        // Start the server
-        app.listen(PORT, () => {
-            console.log(`Server Running on port ${PORT}`);
-        });
-
-        // Start the periodic auction check job
-        startAuctionCheckJob(); // Automatically starts the job when the server is live
-    })
-    .catch((err) => {
-        console.log(err);
+  .connect(process.env.DATABASE_CLOUD)
+  .then(() => {
+    // Start the server
+    app.listen(PORT, () => {
+      console.log(`Server Running on port ${PORT}`);
     });
+
+    // Start the periodic auction check job
+    startAuctionCheckJob(); // Automatically starts the job when the server is live
+  })
+  .catch((err) => {
+    console.log(err);
+  });
 
 // Graceful shutdown
 process.on("SIGINT", () => {
-    console.log("Server shutting down...");
-    process.exit();
+  console.log("Server shutting down...");
+  process.exit();
 });
