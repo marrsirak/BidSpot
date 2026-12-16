@@ -2,7 +2,7 @@
 
 BidSpot is a full-stack online bidding platform built with the MERN stack. Users can list items and place bids on auctions.
 
-**Live demo:**
+**Live demo:** https://bidspott.netlify.app
 
 ## Features
 
