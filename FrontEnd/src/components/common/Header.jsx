@@ -3,7 +3,6 @@ import { useLocation } from "react-router-dom";
 
 // design
 import { AiOutlineMenu, AiOutlineClose } from "react-icons/ai";
-import { IoSearchOutline } from "react-icons/io5";
 import { Container, CustomNavLink, CustomNavLinkList, ProfileCard } from "../../router";
 import { menulists } from "../../utils/data";
 import { ShowOnLogin, ShowOnLogout } from "../../utils/HiddenLink";

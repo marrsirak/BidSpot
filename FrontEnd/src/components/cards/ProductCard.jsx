@@ -1,7 +1,6 @@
 import PropTypes from "prop-types";
 import { RiAuctionFill } from "react-icons/ri";
 import { GiTakeMyMoney } from "react-icons/gi";
-import { MdOutlineFavorite } from "react-icons/md";
 import { Caption, PrimaryButton, Title } from "../common/Design";
 import { NavLink } from "react-router-dom";
 
