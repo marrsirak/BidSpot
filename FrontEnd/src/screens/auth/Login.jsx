@@ -20,7 +20,7 @@ export const Login = () => {
   const [showCodePopup, setShowCodePopup] = useState(false);
   const [resetEmail, setResetEmail] = useState("");
   const [verificationCode, setVerificationCode] = useState("");
-  const [generatedCode, setGeneratedCode] = useState("");
+  const [, setGeneratedCode] = useState("");
   const [showPassword, setShowPassword] = useState(false); // State for toggling password visibility
   const { email, password } = formData;
   const { isLoggedIn } = useSelector((state) => state.auth);
