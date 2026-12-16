@@ -6,7 +6,7 @@ const Request = () => {
   const [requests, setRequests] = useState([]);
   const [loading, setLoading] = useState(true);
   const [selectedReply, setSelectedReply] = useState(null);
-  const [userEmail, setUserEmail] = useState(""); // Store logged-in user's email
+  const [, setUserEmail] = useState(""); // Store logged-in user's email
 
   useEffect(() => {
     const fetchUserAndRequests = async () => {

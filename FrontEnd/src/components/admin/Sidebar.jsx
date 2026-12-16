@@ -3,7 +3,7 @@ import { CiGrid41 } from "react-icons/ci";
 import { IoSettingsOutline } from "react-icons/io5";
 import { MdOutlineCategory } from "react-icons/md";
 import { RiAuctionLine } from "react-icons/ri";
-import { IoIosHeartEmpty, IoIosHelpCircle, IoIosHelpCircleOutline } from "react-icons/io";
+import { IoIosHelpCircleOutline } from "react-icons/io";
 // import { User1 } from "../hero/Hero";
 import { IoIosLogOut } from "react-icons/io";
 import { CgProductHunt } from "react-icons/cg";

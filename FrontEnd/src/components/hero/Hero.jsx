@@ -100,6 +100,7 @@ export const Hero = () => {
   );
 };
 
+// eslint-disable-next-line no-unused-vars -- kept for the upcoming hero search bar
 const SearchBox = () => {
   return (
     <>
